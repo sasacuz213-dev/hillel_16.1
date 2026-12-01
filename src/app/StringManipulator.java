@@ -1,4 +1,6 @@
 package app;
 
-public class StringManipulator {
+@FunctionalInterface
+public interface StringManipulator {
+    String manipulate(String input);
 }
